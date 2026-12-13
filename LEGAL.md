@@ -1,3 +1,10 @@
 # Legal pointers
 
-The single-source Axex Terms of Service and Privacy Policy are published at [PORTAL URL]/terms and [PORTAL URL]/privacy. The source markdown files live in `axex-guardian-portal/legal/`; those documents control if this pointer differs from a copy.
+The canonical Axex Account Intelligence Terms of Use and Privacy Notice are mirrored in [legal/TERMS_OF_USE.md](legal/TERMS_OF_USE.md) and [legal/PRIVACY_NOTICE.md](legal/PRIVACY_NOTICE.md), and published at:
+
+- [Axex Account Intelligence Terms of Use](https://axex-guardian-portal.vercel.app/legal/intelligence/terms)
+- [Axex Account Intelligence Privacy Notice](https://axex-guardian-portal.vercel.app/legal/intelligence/privacy)
+- [Axex Legal Documents](https://axex-guardian-portal.vercel.app/legal)
+- [Axex Data Requests and Deletion](https://axex-guardian-portal.vercel.app/legal/data-requests)
+
+The portal copy is the public canonical copy; these repository files are mirrors.

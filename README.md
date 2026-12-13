@@ -73,4 +73,4 @@ npm run check
 ```
 ## License
 
-This repository is proprietary and All Rights Reserved. See [LICENSE](LICENSE). The Axex Terms and Privacy Policy are published at [PORTAL URL]/terms and [PORTAL URL]/privacy.
+This repository is proprietary and All Rights Reserved. See [LICENSE](LICENSE). The Axex Account Intelligence Terms of Use and Privacy Notice are published at [the Terms of Use](https://axex-guardian-portal.vercel.app/legal/intelligence/terms) and [the Privacy Notice](https://axex-guardian-portal.vercel.app/legal/intelligence/privacy). See the [Axex Legal Documents](https://axex-guardian-portal.vercel.app/legal) hub and [Data Requests and Deletion](https://axex-guardian-portal.vercel.app/legal/data-requests).
